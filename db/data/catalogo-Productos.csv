@@ -1,0 +1,5 @@
+ID;nombre;descripcion;precio;stock;categoria_ID
+1;Laptop;Laptop gamer;1500.00;10;1
+2;Mouse;Mouse inalámbrico;25.00;50;2
+3;Teclado;Teclado mecánico;80.00;30;2
+4;Monitor;Monitor 24 pulgadas;300.00;15;1
